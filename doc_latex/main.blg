@@ -1,0 +1,16 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'main.blg'
+[61] biber:342> INFO - === Mon Sep  8, 2025, 08:10:55
+[74] Biber.pm:421> INFO - Reading 'main.bcf'
+[135] Biber.pm:1002> INFO - Found 9 citekeys in bib section 0
+[149] Biber.pm:4487> INFO - Processing section 0
+[158] Biber.pm:4678> INFO - Looking for bibtex file 'repbib.bib' for section 0
+[159] bibtex.pm:1713> INFO - LaTeX decoding ...
+[166] bibtex.pm:1519> INFO - Found BibTeX data source 'repbib.bib'
+[256] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[256] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[256] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'es-ES'
+[266] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[270] bbl.pm:779> INFO - Output to main.bbl
+[270] Biber.pm:132> WARN - legacy month field 'jan' in entry 'Deco2010' is not an integer - this will probably not sort properly.
+[270] Biber.pm:134> INFO - WARNINGS: 1

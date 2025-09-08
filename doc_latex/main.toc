@@ -1,0 +1,19 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Antecedentes}{2}{section.1}%
+\contentsline {section}{\numberline {2}Problemática}{2}{section.2}%
+\contentsline {section}{\numberline {3}Propuesta de solución}{3}{section.3}%
+\contentsline {section}{\numberline {4}Características}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Características lógicas}{3}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Características físicas}{3}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Recursos requeridos}{4}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Humanos}{4}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Materiales}{4}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Planeación}{5}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Objetivos}{5}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Alcances}{5}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Costo del proyecto}{7}{section.7}%
+\contentsline {paragraph}{1) Recursos humanos (costo mensual total)}{7}{section*.7}%
+\contentsline {paragraph}{2) Costo de recursos humanos para }{7}{section*.8}%
+\contentsline {paragraph}{3) Costo total (incluyendo recursos materiales)}{7}{section*.9}%
+\contentsline {paragraph}{4) Conversión aproximada a USD (usando 1 USD = 18.66 MXN)}{7}{section*.10}%
+\contentsline {section}{Referencias}{8}{section*.12}%
